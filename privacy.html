@@ -42,6 +42,15 @@
 </ul>
 <p>写真や入力に、人の顔・名前などの個人情報が入らないようにしてください。</p>
 
+<h2>AIアドバイス・週間AIレポート（Pro）</h2>
+<p>Proの方が、アプリ内の同意画面で同意した場合に限り、1日1回の「AIアドバイス」と週1回の「週間AIレポート」を作るため、記録から端末の中で計算した数字のまとめだけを、上と同じ中継サーバー（Cloudflare）を通じて Anthropic社のAI（Claude）に送ります。</p>
+<ul>
+  <li><strong>送るもの：</strong>体重・目標体重とその変化、体脂肪率・骨格筋率の変化、トレーニングの日数・部位ごとのセット数と総挙上量・記録が伸びた種目の数、食事の記録の数とバランスの判定の数、体の写真を撮ったかどうか、なりたい体型、重さの単位、日付、言語設定、購入の取引情報（Proの確認のため）。写真・料理名・メモなどの文字は送りません</li>
+  <li><strong>保存：</strong>送った数字は開発者のサーバーに保存せず、ログにも残しません。アドバイスとレポートは端末の中にだけ保存されます。Anthropic社では、送られた内容がAIの学習には使われず、最長30日で削除されます</li>
+  <li><strong>回数の管理：</strong>1日1回・週1回の制限のため、購入の取引IDと利用回数をサーバーに保存します</li>
+  <li>同意は「設定」からいつでも取り消せます。無料の方・同意していない方は、何も送信しません（端末の中だけで作る「今日のひとこと」が表示されます）</li>
+</ul>
+
 <h2>不具合・ご要望の送信について</h2>
 <p>アプリ内の「不具合・ご要望を送る」から送信を選んだ場合に限り、入力された内容、任意で入力された返信用メールアドレス、アプリのバージョン、OSのバージョン、端末の機種、言語設定を、当方が管理するサーバー（Cloudflare）へ送信します。これらは不具合の調査・アプリの改善・お問い合わせへの返信のためだけに使い、第三者に提供・販売することはありません。IPアドレスは保存しません（短時間の大量送信を防ぐため、元に戻せない形に変換した値を最長2日間だけ使います）。アプリ内の記録・写真・お名前は送信されません。削除を希望される場合はサポート窓口までご連絡ください。</p>
 
@@ -86,6 +95,9 @@
 
 <h2>AI features (meal check and body-change analysis)</h2>
 <p>Only after you agree on the in-app consent screen and choose to run the feature, we send: for meal check, one meal photo (resized, location metadata removed) or the meal text/items you typed, with your language setting; for body-change analysis, the two body photos you select (resized to 1000px on the long side, location metadata removed). Data goes via a relay server we operate (Cloudflare) to Anthropic (Claude) for analysis. By default, faces in body photos are blurred on your device before sending (you can choose to include the face each time); if face blurring fails, nothing is sent. Photos are not saved or logged on our server, and results are stored only on your device. As described on the in-app consent screen, Anthropic does not use the data for AI training and deletes it within up to 30 days. To enforce usage limits, our server stores a per-device key (Apple App Attest) or your purchase transaction ID (Pro) together with usage counts; these are not linked to your name or email. You can withdraw consent in Settings at any time.</p>
+
+<h2>AI advice and weekly AI report (Pro)</h2>
+<p>Only for Pro members who agree on the in-app consent screen, the app sends a summary of numbers calculated on your device from your records, via the same relay server (Cloudflare), to Anthropic (Claude) to create one daily AI tip and one weekly AI report: your weight, goal weight and their changes, changes in body fat and skeletal muscle rate, workout days, sets and volume per body part, the number of exercises that improved, the number of meals logged and their balance ratings, whether you took a body photo, your goal body type, weight unit, date, language setting and your purchase transaction (to confirm Pro). Photos, dish names and notes are never sent. The numbers are not saved or logged on our server; advice and reports are stored only on your device. Anthropic does not use the data for AI training and deletes it within up to 30 days. To enforce the once-a-day / once-a-week limits, our server stores your purchase transaction ID with usage counts. You can withdraw consent in Settings at any time. Free users and users who have not agreed send nothing (they see an on-device "Today's tip" instead).</p>
 
 <h2>Feedback you send</h2>
 <p>Only when you choose to send a message from "Send feedback" in the app, we send the text you entered, the reply email address if you provide one, the app version, the OS version, the device model and your language setting to a server we operate (Cloudflare). We use this information only to investigate problems, improve the app and reply to you, and we never sell or share it with third parties. We do not store your IP address (a one-way hashed value is kept for up to two days only to prevent abuse). Your records, photos and name are never sent. To request deletion, please contact our support.</p>
